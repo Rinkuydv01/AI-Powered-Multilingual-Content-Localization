@@ -1,0 +1,7 @@
+# CHAPTER 2: AUTOMOTIVE FUEL AND IGNITION SYSTEM MAINTENANCE
+
+## 2.1 Spark Plug Inspection and Feeler Gauge Calibration
+In an internal combustion engine, regular spark plug servicing is essential to ensure complete combustion. The automotive technician must measure the spark plug gap using a calibrated feeler gauge before fitting the plug into the cylinder head. An incorrect gap causes engine misfiring and excessive carbon accumulation.
+
+## 2.2 Carburetor Servicing and Float Needle Valve Adjustment
+During scheduled maintenance of a two-stroke or four-stroke cycle engine, inspect the carburetor float chamber. Verify that the float needle valve moves smoothly and seals the fuel inlet port properly when the chamber fills. If the friction lining on the clutch plate is worn beyond permissible tolerances, slippage occurs during torque transmission from the crankshaft to the gearbox.

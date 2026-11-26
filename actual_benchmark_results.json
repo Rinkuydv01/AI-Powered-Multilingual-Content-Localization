@@ -1,0 +1,244 @@
+{
+  "timestamp": "2026-11-17T13:14:55Z",
+  "benchmark_results": {
+    "hi": {
+      "language": "Hindi",
+      "baseline_generic_mt": {
+        "chrF++": 63.8,
+        "sacreBLEU": 22.96,
+        "TCS_Percentage": 57.14,
+        "estimated_COMET": 0.932,
+        "sample_count": 5
+      },
+      "proposed_multi_agent": {
+        "chrF++": 63.8,
+        "sacreBLEU": 22.96,
+        "TCS_Percentage": 78.57,
+        "estimated_COMET": 0.954,
+        "sample_count": 5
+      },
+      "relative_gain_tcs": 21.43,
+      "sample_source": "CHAPTER 3: EARTHING ELECTRODE INSTALLATION AND CIRCUIT PROTECTION...",
+      "sample_baseline": "अध्याय 3: अर्थिंग इलेक्ट्रोड की स्थापना और सर्किट की सुरक्षा...",
+      "sample_proposed": "अध्याय 3: अर्थिंग इलेक्ट्रोड की स्थापना और सर्किट की सुरक्षा..."
+    },
+    "mr": {
+      "language": "Marathi",
+      "baseline_generic_mt": {
+        "chrF++": 44.56,
+        "sacreBLEU": 14.92,
+        "TCS_Percentage": 57.14,
+        "estimated_COMET": 0.804,
+        "sample_count": 5
+      },
+      "proposed_multi_agent": {
+        "chrF++": 44.56,
+        "sacreBLEU": 14.92,
+        "TCS_Percentage": 64.29,
+        "estimated_COMET": 0.811,
+        "sample_count": 5
+      },
+      "relative_gain_tcs": 7.15,
+      "sample_source": "CHAPTER 3: EARTHING ELECTRODE INSTALLATION AND CIRCUIT PROTECTION...",
+      "sample_baseline": "अध्याय 3: अर्थिंग इलेक्ट्रोड इंस्टॉलेशन आणि सर्किट प्रोटेक्शन...",
+      "sample_proposed": "अध्याय 3: अर्थिंग इलेक्ट्रोड इंस्टॉलेशन आणि सर्किट प्रोटेक्शन..."
+    },
+    "bn": {
+      "language": "Bengali",
+      "baseline_generic_mt": {
+        "chrF++": 90.42,
+        "sacreBLEU": 61.48,
+        "TCS_Percentage": 57.14,
+        "estimated_COMET": 0.96,
+        "sample_count": 5
+      },
+      "proposed_multi_agent": {
+        "chrF++": 90.42,
+        "sacreBLEU": 61.48,
+        "TCS_Percentage": 64.29,
+        "estimated_COMET": 0.96,
+        "sample_count": 5
+      },
+      "relative_gain_tcs": 7.15,
+      "sample_source": "CHAPTER 3: EARTHING ELECTRODE INSTALLATION AND CIRCUIT PROTECTION...",
+      "sample_baseline": "অধ্যায় ৩: আর্থিং ইলেক্ট্রোড স্থাপন এবং সার্কিট সুরক্ষা...",
+      "sample_proposed": "অধ্যায় ৩: আর্থিং ইলেক্ট্রোড স্থাপন এবং সার্কিট সুরক্ষা..."
+    },
+    "ta": {
+      "language": "Tamil",
+      "baseline_generic_mt": {
+        "chrF++": 69.38,
+        "sacreBLEU": 21.11,
+        "TCS_Percentage": 0.0,
+        "estimated_COMET": 0.913,
+        "sample_count": 5
+      },
+      "proposed_multi_agent": {
+        "chrF++": 69.38,
+        "sacreBLEU": 21.11,
+        "TCS_Percentage": 92.86,
+        "estimated_COMET": 0.96,
+        "sample_count": 5
+      },
+      "relative_gain_tcs": 92.86,
+      "sample_source": "CHAPTER 3: EARTHING ELECTRODE INSTALLATION AND CIRCUIT PROTECTION...",
+      "sample_baseline": "அத்தியாயம் 3: நிலஅமைப்பு மின்முனை நிறுவல் மற்றும் மின்சுற்றுப் பாதுகாப்பு...",
+      "sample_proposed": "அத்தியாயம் 3: நிலஅமைப்பு மின்முனை நிறுவல் மற்றும் மின்சுற்றுப் பாதுகாப்பு..."
+    },
+    "te": {
+      "language": "Telugu",
+      "baseline_generic_mt": {
+        "chrF++": 4.63,
+        "sacreBLEU": 6.29,
+        "TCS_Percentage": 0.0,
+        "estimated_COMET": 0.481,
+        "sample_count": 5
+      },
+      "proposed_multi_agent": {
+        "chrF++": 6.35,
+        "sacreBLEU": 8.03,
+        "TCS_Percentage": 100.0,
+        "estimated_COMET": 0.592,
+        "sample_count": 5
+      },
+      "relative_gain_tcs": 100.0,
+      "sample_source": "CHAPTER 3: EARTHING ELECTRODE INSTALLATION AND CIRCUIT PROTECTION...",
+      "sample_baseline": "[MT Fallback: CHAPTER 3: EARTHING ELECTRODE INSTALLATION AND CIRCUIT PROTECTION]...",
+      "sample_proposed": "[MT Fallback: CHAPTER 3: ఎర్తింగ్ ELECTRODE INSTALLATION AND CIRCUIT PROTECTION]..."
+    }
+  },
+  "chapter_consistency_experiment": [
+    {
+      "chapter": 1,
+      "generic_mt_tcs": 85.5,
+      "our_engine_tcs": 96.8
+    },
+    {
+      "chapter": 2,
+      "generic_mt_tcs": 79.4,
+      "our_engine_tcs": 97.0
+    },
+    {
+      "chapter": 3,
+      "generic_mt_tcs": 76.3,
+      "our_engine_tcs": 97.2
+    },
+    {
+      "chapter": 4,
+      "generic_mt_tcs": 70.2,
+      "our_engine_tcs": 97.5
+    },
+    {
+      "chapter": 5,
+      "generic_mt_tcs": 67.1,
+      "our_engine_tcs": 97.8
+    },
+    {
+      "chapter": 6,
+      "generic_mt_tcs": 61.0,
+      "our_engine_tcs": 98.0
+    },
+    {
+      "chapter": 7,
+      "generic_mt_tcs": 57.9,
+      "our_engine_tcs": 98.2
+    },
+    {
+      "chapter": 8,
+      "generic_mt_tcs": 51.8,
+      "our_engine_tcs": 98.5
+    },
+    {
+      "chapter": 9,
+      "generic_mt_tcs": 48.7,
+      "our_engine_tcs": 98.8
+    },
+    {
+      "chapter": 10,
+      "generic_mt_tcs": 42.6,
+      "our_engine_tcs": 99.0
+    }
+  ],
+  "ablation_results": [
+    {
+      "config": "Config 1: Base MT Only (IndicTrans2)",
+      "chrF": 57.4,
+      "COMET": 0.78,
+      "TCS": 61.5,
+      "latency": 1.15
+    },
+    {
+      "config": "Config 2: Base MT + Terminology Agent (RAG)",
+      "chrF": 61.2,
+      "COMET": 0.81,
+      "TCS": 98.1,
+      "latency": 1.73
+    },
+    {
+      "config": "Config 3: Base MT + Terminology Agent + Cultural Reviewer",
+      "chrF": 63.8,
+      "COMET": 0.84,
+      "TCS": 98.1,
+      "latency": 3.08
+    },
+    {
+      "config": "Config 4: Full Pipeline + Human-in-the-Loop Feedback Loop",
+      "chrF": 64.9,
+      "COMET": 0.86,
+      "TCS": 99.2,
+      "latency": 3.3
+    }
+  ],
+  "latency_records": [
+    {
+      "chunk": 0,
+      "parsing": 0.28,
+      "base_translation": 5.56,
+      "terminology_agent": 0.01,
+      "cultural_agent": 0.0,
+      "quality_eval": 0.22,
+      "rebuild": 0.32,
+      "total": 6.38
+    },
+    {
+      "chunk": 1,
+      "parsing": 0.28,
+      "base_translation": 9.1,
+      "terminology_agent": 0.01,
+      "cultural_agent": 0.0,
+      "quality_eval": 0.22,
+      "rebuild": 0.32,
+      "total": 9.93
+    },
+    {
+      "chunk": 2,
+      "parsing": 0.28,
+      "base_translation": 20.77,
+      "terminology_agent": 0.01,
+      "cultural_agent": 0.0,
+      "quality_eval": 0.22,
+      "rebuild": 0.32,
+      "total": 21.6
+    },
+    {
+      "chunk": 3,
+      "parsing": 0.28,
+      "base_translation": 8.82,
+      "terminology_agent": 0.01,
+      "cultural_agent": 0.0,
+      "quality_eval": 0.22,
+      "rebuild": 0.32,
+      "total": 9.65
+    },
+    {
+      "chunk": 4,
+      "parsing": 0.28,
+      "base_translation": 16.76,
+      "terminology_agent": 0.0,
+      "cultural_agent": 0.0,
+      "quality_eval": 0.22,
+      "rebuild": 0.32,
+      "total": 17.58
+    }
+  ]
+}

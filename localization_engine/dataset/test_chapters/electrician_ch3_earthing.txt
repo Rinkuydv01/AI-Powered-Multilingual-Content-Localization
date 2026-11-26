@@ -1,0 +1,23 @@
+# CHAPTER 3: EARTHING ELECTRODE INSTALLATION AND CIRCUIT PROTECTION
+
+## 3.1 Purpose and Principles of Workshop Earthing
+The primary purpose of earthing is to provide an immediate and low-resistance discharge path for fault current directly into the earth electrode. Without an effective earthing system, leakage current passing through electrical machinery enclosures creates severe shock hazards for operators and apprentices working on the shop floor.
+
+## 3.2 Standard Procedure for Pipe Earthing
+To install a standard pipe earthing system compliant with Indian Standard IS: 3043:
+- 1. Excavate an earth pit having a depth of 3.0 meters and a diameter of 1.5 meters.
+- 2. Install a 38 mm diameter galvanized iron (GI) pipe vertically at the center of the earth pit.
+- 3. Fill the pit with alternate layers of charcoal and salt up to a height of 2.0 meters around the electrode to retain soil moisture.
+- 4. Fasten the earth continuity conductor firmly using 8 SWG solid copper wire.
+- 5. Measure the final insulation resistance using a Megger insulation tester.
+- 6. For commercial electrical substations, verify that the measured resistance is strictly below 1.0 Ohm.
+
+## 3.3 Overcurrent Protection and Miniature Circuit Breakers
+Circuit protection is achieved by installing a miniature circuit breaker (MCB) rated for the prospective fault current. The technician must inspect the manufacturer trip curve to verify that overcurrent tripping occurs before cable thermal degradation begins. Always connect the phase wire through the switch and connect the neutral wire directly to the load terminal.
+
+## 3.4 Recommended Earth Electrode Specifications
+Table 3.1 outlines the standardized dimensions for workshop earth electrodes:
+Electrode Type | Material Specification | Minimum Diameter | Required Depth
+Pipe Electrode | Galvanized Iron (GI) | 38 mm | 2.5 to 3.0 m
+Plate Electrode | Cast Iron (CI) | 600 x 600 mm | 3.0 m
+Strip Electrode | Solid Copper | 25 x 1.6 mm | 1.5 m

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# OS Artifacts
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Runtime temporary data & test outputs
+uploads/
+output/
+test_indic_output.pdf
+test_glossary.db

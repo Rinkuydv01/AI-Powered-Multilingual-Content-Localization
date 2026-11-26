@@ -1,0 +1,23 @@
+# CHAPTER 1: INTRAVENOUS CANNULATION AND VITAL SIGNS MONITORING
+
+## 1.1 Clinical Purpose of Aseptic Intravenous Access
+The primary clinical objective of intravenous cannulation is to establish an immediate, aseptic access route for fluid resuscitation, pharmacological delivery, and blood component administration. Maintaining strict aseptic technique throughout the cannulation sequence prevents bloodstream infections and vascular phlebitis in acute clinical wards.
+
+## 1.2 Procedure for Peripheral IV Line Insertion
+To establish a secure peripheral IV line compliant with clinical infection control standards:
+- 1. Perform surgical hand antisepsis and assemble a calibrated IV line and tourniquet.
+- 2. Identify the cephalic or basilic vein and palpate for elasticity.
+- 3. Clean the insertion site with 70% isopropyl alcohol and allow it to dry completely.
+- 4. Insert the safety cannula at a 15 to 30 degree angle bevel-up until blood flashback is visible.
+- 5. Advance the catheter into the vein while retracting the needle stylet.
+- 6. Connect the IV line infusion and secure the site with sterile transparent dressing.
+
+## 1.3 Hemodynamic Assessment and Vital Signs
+Patient assessment requires systematic documentation of vital signs prior to initiating infusion. Technicians must record blood pressure using an calibrated sphygmomanometer, evaluate peripheral pulse volume, and document respiratory frequency. Any sudden hypotension or hemodynamic instability warrants immediate suspension of infusion.
+
+## 1.4 Clinical Diagnostic Equipment Specifications
+Table 1.1 outlines the standardized diagnostic parameters for acute inpatient care:
+Equipment Type | Clinical Function | Calibration Interval | Normal Clinical Range
+Sphygmomanometer | Blood Pressure Measurement | 6 Months | 120/80 mmHg (Adult)
+Safety IV Cannula | Intravenous Fluid Infusion | Single Use | 18G to 22G Gauge
+Pulse Oximeter | Arterial Oxygen Saturation | Annual | 95% to 100% SpO2
